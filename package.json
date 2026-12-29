@@ -7,7 +7,9 @@
     "node": "18.0.0"
   },
   "scripts": {
-    "start": "node index.js"
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
+    "start": "node init && node index.js"
   },
   "author": "",
   "license": "ISC",
